@@ -72,7 +72,7 @@ const PROPOSAL_FIELDS = [
   { sec: "Administratif & contrats", fields: [
     { k: "demarches", l: "Démarches administratives", t: "select", o: ["", "Tout inclus (CONSUEL, EDF OA, Enedis, mairie)", "Partiellement inclus", "Non inclus"], q: "qui prend en charge : l'attestation CONSUEL, le contrat EDF OA (rachat du surplus + prime), le raccordement Enedis et la déclaration préalable en mairie ?" },
     { k: "primeChiffree", l: "Régime de revente (EDF OA)", t: "select", o: ["", "Autoconsommation avec vente du surplus (contrat 20 ans chiffré)", "Vente totale", "Non précisé"], q: "la prime à l'autoconsommation a été supprimée par l'arrêté S21 du 1er juin 2026. Le contrat EDF OA prévu est-il bien l'autoconsommation avec vente du surplus, au tarif en vigueur (≈ 4 c€/kWh, garanti 20 ans) ? Merci de chiffrer le tarif d'achat du surplus dans le devis." },
-    { k: "tvaTaux", l: "TVA appliquée", t: "select", o: ["", "10 %", "20 %"], q: "quel taux de TVA s'applique, et est-il cohérent avec la puissance installée et l'ancienneté du logement ?" }
+    { k: "tvaTaux", l: "TVA appliquée", t: "select", o: ["", "5,5 %", "10 %", "20 %"], q: "quel taux de TVA s'applique, et est-il cohérent avec la puissance installée et l'ancienneté du logement ?" }
   ]},
   { sec: "Batterie & évolutivité", fields: [
     { k: "ondHybride", l: "Compatibilité batterie future", t: "select", o: ["", "Onduleur hybride (prêt)", "Batterie AC ajoutable plus tard", "Non prévu", "À préciser"], q: "l'onduleur est-il hybride (prêt pour une batterie) ou permet-il d'ajouter une batterie AC plus tard ? Quel impact sur les garanties et le monitoring si j'ajoute une batterie dans 2-3 ans ?" },
@@ -236,18 +236,39 @@ const SEED = {
   {
    "id": "hellio",
    "name": "Hellio",
-   "vals": {
-    "dateDevis": "19/11/2025",
+      "vals": {
+    "dateDevis": "19/11/2026",
     "prixTTC": "5512",
     "mode": "Achat",
+    "delai": "12",
     "panneauMarque": "Jinko Solar",
     "panneauModele": "Tiger Neo 54HL4M-BDV",
     "panneauWc": "500",
     "nbPanneaux": "6",
+    "tier1": "Oui",
+    "garProduit": "25",
+    "garPerfPct": "87.4",
+    "garPerfAns": "30",
     "ondType": "Micro-onduleurs",
     "ondMarque": "ATMOC",
     "ondModele": "MI-1000-2M",
-    "batteriePrevue": "Non prévue"
+    "garOnduleur": "25",
+    "garMainOeuvre": "25",
+    "monitoring": "Application incluse, gratuite",
+    "poseInterne": "Sous-traitance",
+    "rge": "Oui + num\u00e9ro fourni",
+    "assurance": "Attestations jointes au devis",
+    "poseType": "Surimpos\u00e9",
+    "fixationMarque": "K2 Systems",
+    "TPE": "Non pr\u00e9cis\u00e9",
+    "demarches": "Tout inclus (CONSUEL, EDF OA, Enedis, mairie)",
+    "primeChiffree": "Non pr\u00e9cis\u00e9",
+    "tvaTaux": "5,5 %",
+    "ondHybride": "Batterie AC ajoutable plus tard",
+    "batteriePrevue": "Non pr\u00e9vue",
+    "optionsCachees": "Aucune (confirm\u00e9 par \u00e9crit)",
+    "acompte": "1653.6",
+    "notesSuivi": "R\u00e9ponses de Corentin PROST (30/11/2026) : d\u00e9lai 3 mois max signature\u2192pose (d\u00e9pend mairie/fournisseurs), aucune p\u00e9nalit\u00e9 de retard pr\u00e9vue. Panneaux Jinko Tiger Neo 54HL4M-BDV : fiche technique fournie (IEC 61215:2021 + IEC 61730:2023), garantie 25 ans pi\u00e8ces / 30 ans rendement, lin\u00e9aire 1 % an 1 puis 0,40 %/an soit 87,4 % \u00e0 30 ans, pas d'extension. \u26a0\ufe0f Tier 1 BNEF : la fiche technique ne le prouve pas \u2192 exiger une source dat\u00e9e BNEF. Micro-onduleurs ATMOC garantis 25 ans PI\u00c8CES + MAIN-D'\u0152UVRE + D\u00c9PLACEMENT, sans extension. Pose couverte par la d\u00e9cennale ; en cas de probl\u00e8me, c'est le partenaire qui doit remettre le chantier en conformit\u00e9. \u26a0\ufe0f SOUS-TRAITANCE CONFIRM\u00c9E : chantier r\u00e9alis\u00e9 par AquaClim Service (Lorient) ; Hellio \u00ab porte les garanties \u00bb (si AquaClim dispara\u00eet, Hellio doit trouver un autre partenaire) \u2192 exiger les qualifications RGE + attestations d\u00e9cennale/RC pro d'AQUACLIM elle-m\u00eame, et le num\u00e9ro de la qualification QUALIBAT (5912/5913 PROB photovolta\u00efque). Certificat QUALIBAT Hellio fourni : valable seulement jusqu'au 02/12/2026 \u2192 exiger le renouvellement AVANT signature. Attestations Generali : RC pro + d\u00e9cennale, photovolta\u00efque explicitement couvert, validit\u00e9 26/06/2026 \u2192 31/12/2026 (courte : v\u00e9rifier le renouvellement au moment de la pose). Monitoring Atmozen gratuit (production, autoconsommation, \u00e9tat par panneau et par micro-onduleur). Surimpos\u00e9 (choix anti-infiltration), fixations K2 Systems, TPE \u00e0 confirmer en visite technique, garantie \u00e9tanch\u00e9it\u00e9 = d\u00e9cennale. D\u00e9marches toutes incluses (CONSUEL, EDF OA, Enedis, mairie). \u26a0\ufe0f TVA 5,5 % au devis mais urgence commerciale : \u00ab possible que jusqu'\u00e0 demain, sinon devis \u00e0 20 % \u00bb. \u00c0 relativiser : \u00e0 3 kWc sur logement de plus de 2 ans, le taux l\u00e9gal est 10 % ; le 5,5 % n'existe que si un syst\u00e8me de pilotage/EMS est install\u00e9 \u2192 exiger par \u00e9crit le taux l\u00e9gal appliqu\u00e9 et son fondement. Batteries AC ajoutables d\u00e8s maintenant ou plus tard, \u00ab aucun impact sur les garanties \u00bb ; panneaux ajoutables via micro-onduleurs suppl\u00e9mentaires. Emplacement batterie + passage de c\u00e2bles \u00e0 d\u00e9finir en visite technique \u2192 faire inscrire au devis avant signature. \u00c9ch\u00e9ancier : 30 % \u00e0 l'accord mairie, 70 % fin de chantier. Devis cl\u00e9 en main, visite technique de v\u00e9rification pr\u00e9vue. R\u00e9f\u00e9rences clients promises sur demande."
    },
    "checks": {}
   },
@@ -261,7 +282,7 @@ const SEED = {
 };
 
 
-const STORE_KEY = "pv-comparateur-v4";
+const STORE_KEY = "pv-comparateur-v5";
 let state = load();
 let selectedId = state.proposals.length ? state.proposals[0].id : null;
 

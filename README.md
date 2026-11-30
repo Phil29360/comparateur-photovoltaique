@@ -18,10 +18,11 @@ Application locale (un seul dossier, sans installation, sans serveur) pour analy
 
 | Paramètre | Valeur | Commentaire |
 |---|---|---|
-| Productivité | 1 300 kWh/kWc/an | Plein sud, pente 40°, à affiner selon la région |
+| Productivité | 1 200 kWh/kWc/an | Finistère (plage réaliste 1 150 – 1 250), plein sud, pente 40° |
 | Prix électricité | 0,2516 €/kWh TTC | Tarif BLEU moyen |
 | Rachat du surplus | 0,04 €/kWh | Tarif EDF OA S21, révisé chaque trimestre |
-| Prime autoconsommation | 80 €/kWc | ≤ 9 kWc, révisée chaque trimestre |
+| Consommation annuelle | 4 000 kWh (réel 3 970 kWh / 1 086 €) | Valeur par défaut du profil |
+| Prime autoconsommation | 0 €/kWc | SUPPRIMÉE par l'arrêté S21 du 1er juin 2026 (sauf DCR déposées avant le 5 juin 2026) |
 | Autoconsommation sans batterie | 30 % | 2 personnes + PAC (à recaler sur les relevés Linky) |
 | Autoconsommation avec batterie | 60 % | Batterie ~5 kWh |
 
