@@ -185,7 +185,7 @@ const SEED = {
    "name": "Artyseo",
       "vals": {
     "dateDevis": "21/10/2026",
-    "prixTTC": "5718.10",
+    "prixTTC": "6289.06",
     "mode": "Achat",
     "delai": "18",
     "panneauMarque": "DMEGC Solar",
@@ -218,7 +218,7 @@ const SEED = {
     "emplacementBat": "",
     "acompte": "1886.72",
     "optionsCachees": "\xc0 creuser",
-    "notesSuivi": "R\xe9ponses de David LAVERSANNE (01/12/2026) + NOUVEAU DEVIS (m\xeame n\xb0 DEV-20261021-04841) : Prix mis \xe0 jour : 5 718,10 \u20ac TTC (d\xe9tail : fixations K2 1 484,60 \u20ac + pack \xe9lectrique protection 1 310,00 \u20ac + pose forfait 3 kW 1 923,50 \u20ac + mat\xe9riel). \u26a0\ufe0f TVA 20 % au devis \u2192 CONTESTER : \xe0 3 kWc sur logement de plus de 2 ans, le taux l\xe9gal de r\xe9f\xe9rence est 10 %, soit 5 241,59 \u20ac au lieu de 5 718,10 \u20ac (+476 \u20ac \xe0 r\xe9cup\xe9rer). D\xe9lai : commande en d\xe9cembre \u2192 pose AVRIL 2027 (~18 semaines), \xab d\xe9lais maximum \xbb, aucune p\xe9nalit\xe9 pr\xe9vue (le 6-12 semaines au devis concerne la livraison du mat\xe9riel K2). Garanties confirm\xe9es : 25 ans PI\xc8CES + MAIN-D'\u0152UVRE + D\xc9PLACEMENT, 30 ans usure panneaux \xe0 87,4 % (0,4 %/an), fiche DMEGC fournie (IEC 61215 + 61730), d\xe9lai d'intervention SAV 72 h. \u26a0\ufe0f Le devis mentionne \xab garantie produit \xe0 vie \xbb alors que la fiche DMEGC dit 25 ans \u2192 faire corriger par \xe9crit (25 ans). POSE : couvreurs 100 % de l'entreprise, SANS sous-traitance, SAV g\xe9r\xe9 en interne \u2192 \xe0 faire confirmer par \xe9crit. \xc9volutivit\xe9 confirm\xe9e : micro-onduleurs, batterie AC ajoutable \xab en fin de course \xbb sans c\xe2ble suppl\xe9mentaire, +1 micro-onduleur par 2 panneaux ajout\xe9s. Prime : \xab plus de prime depuis mars 2026 \xbb (l'arr\xeat\xe9 officiel date du 1er juin 2026 \u2014 peu importe, prime = 0). \u26a0\ufe0f Preuve Tier 1 fournie = capture d'\xe9cran CHATGPT, pas une source BloombergNEF \u2192 acceptable en premi\xe8re approche (DMEGC est vraisemblablement Tier 1) mais exiger un lien dat\xe9 BNEF pour faire valoir le classement. Reste \xe0 obtenir : monitoring (application, gratuit \xe0 vie ?), r\xe9f\xe9rence du certificat RGE/QualiPV, prix ferme 24 mois de l'option batterie, \xe9ch\xe9ancier de paiement conforme."
+    "notesSuivi": "R\xe9ponses de David LAVERSANNE (01/12/2026) + NOUVEAU DEVIS (m\xeame n\xb0 DEV-20261021-04841) : Total du devis : 6 289,06 \u20ac TTC (net HT 5 240,88 \u20ac apr\xe8s remise commerciale de 20 % = \u22121 310,22 \u20ac ; TVA 20 % = 1 048,18 \u20ac ; devis valable jusqu'au 31/12/2026, r\xe8glement par pr\xe9l\xe8vement). D\xe9tail : fixations K2 1 484,60 \u20ac + pack \xe9lectrique protection 1 310,00 \u20ac + pose forfait 3 kW 1 923,50 \u20ac (lignes d\xe9j\xe0 remis\xe9es) + mat\xe9riel. \u26a0\ufe0f TVA 20 % au devis \u2192 CONTESTER : \xe0 3 kWc sur logement de plus de 2 ans, le taux l\xe9gal de r\xe9f\xe9rence est 10 %, soit 5 764,97 \u20ac au lieu de 6 289,06 \u20ac (+524 \u20ac \xe0 r\xe9cup\xe9rer). D\xe9lai : commande en d\xe9cembre \u2192 pose AVRIL 2027 (~18 semaines), \xab d\xe9lais maximum \xbb, aucune p\xe9nalit\xe9 pr\xe9vue. \u26a0\ufe0f \xc9carts \xe0 clarifier : le devis indique \xab pose estim\xe9e 4 \xe0 12 semaines \xbb et livraison mat\xe9riel K2 6 \xe0 12 semaines, le mail annonce avril 2027 (~18 semaines). Garanties confirm\xe9es : 25 ans PI\xc8CES + MAIN-D'\u0152UVRE + D\xc9PLACEMENT, 30 ans usure panneaux \xe0 87,4 % (0,4 %/an), fiche DMEGC fournie (IEC 61215 + 61730), d\xe9lai d'intervention SAV 72 h. \u26a0\ufe0f Le devis mentionne \xab garantie produit \xe0 vie \xbb alors que la fiche DMEGC dit 25 ans \u2192 faire corriger par \xe9crit (25 ans). POSE : couvreurs 100 % de l'entreprise, SANS sous-traitance, SAV g\xe9r\xe9 en interne \u2192 \xe0 faire confirmer par \xe9crit. \xc9volutivit\xe9 confirm\xe9e : micro-onduleurs, batterie AC ajoutable \xab en fin de course \xbb sans c\xe2ble suppl\xe9mentaire, +1 micro-onduleur par 2 panneaux ajout\xe9s. Prime : \xab plus de prime depuis mars 2026 \xbb (l'arr\xeat\xe9 officiel date du 1er juin 2026 \u2014 peu importe, prime = 0). \u26a0\ufe0f Preuve Tier 1 fournie = capture d'\xe9cran CHATGPT, pas une source BloombergNEF \u2192 acceptable en premi\xe8re approche (DMEGC est vraisemblablement Tier 1) mais exiger un lien dat\xe9 BNEF pour faire valoir le classement. Reste \xe0 obtenir : monitoring (application, gratuit \xe0 vie ?), r\xe9f\xe9rence du certificat RGE/QualiPV, prix ferme 24 mois de l'option batterie, \xe9ch\xe9ancier de paiement conforme."
    },
    "checks": {}
   },
@@ -294,7 +294,7 @@ const SEED = {
 };
 
 
-const STORE_KEY = "pv-comparateur-v9";
+const STORE_KEY = "pv-comparateur-v10";
 let state = load();
 let selectedId = state.proposals.length ? state.proposals[0].id : null;
 
