@@ -183,30 +183,42 @@ const SEED = {
   {
    "id": "artyseo",
    "name": "Artyseo",
-   "vals": {
-    "dateDevis": "21/10/2025",
-    "prixTTC": "6289.06",
+      "vals": {
+    "dateDevis": "21/10/2026",
+    "prixTTC": "5718.10",
     "mode": "Achat",
+    "delai": "18",
     "panneauMarque": "DMEGC Solar",
     "panneauModele": "DM500M10RT-B60HBT",
     "panneauWc": "500",
     "nbPanneaux": "6",
+    "tier1": "Oui",
     "garProduit": "25",
+    "garPerfPct": "87.4",
     "garPerfAns": "30",
     "ondType": "Micro-onduleurs",
     "ondMarque": "ATMOC",
     "ondModele": "MI-1000-2M (2 MPPT)",
     "garOnduleur": "25",
-    "poseInterne": "À préciser",
-    "rge": "Oui + numéro fourni",
+    "garMainOeuvre": "25",
+    "monitoring": "",
+    "poseInterne": "Salari\xe9s de l'entreprise",
+    "rge": "Oui + num\xe9ro fourni",
     "assurance": "Attestations jointes au devis",
-    "poseType": "Surimposé",
+    "poseType": "Surimpos\xe9",
     "fixationMarque": "K2 Systems (SolidRail/MiniRail)",
+    "TPE": "",
+    "references": "",
     "demarches": "Tout inclus (CONSUEL, EDF OA, Enedis, mairie)",
+    "primeChiffree": "",
     "tvaTaux": "20 %",
-    "batteriePrevue": "Non prévue",
+    "ondHybride": "Batterie AC ajoutable plus tard",
+    "batteriePrevue": "Non pr\xe9vue",
+    "slotsRoof": "",
+    "emplacementBat": "",
     "acompte": "1886.72",
-    "optionsCachees": "À creuser"
+    "optionsCachees": "\xc0 creuser",
+    "notesSuivi": "R\xe9ponses de David LAVERSANNE (01/12/2026) + NOUVEAU DEVIS (m\xeame n\xb0 DEV-20261021-04841) : Prix mis \xe0 jour : 5 718,10 \u20ac TTC (d\xe9tail : fixations K2 1 484,60 \u20ac + pack \xe9lectrique protection 1 310,00 \u20ac + pose forfait 3 kW 1 923,50 \u20ac + mat\xe9riel). \u26a0\ufe0f TVA 20 % au devis \u2192 CONTESTER : \xe0 3 kWc sur logement de plus de 2 ans, le taux l\xe9gal de r\xe9f\xe9rence est 10 %, soit 5 241,59 \u20ac au lieu de 5 718,10 \u20ac (+476 \u20ac \xe0 r\xe9cup\xe9rer). D\xe9lai : commande en d\xe9cembre \u2192 pose AVRIL 2027 (~18 semaines), \xab d\xe9lais maximum \xbb, aucune p\xe9nalit\xe9 pr\xe9vue (le 6-12 semaines au devis concerne la livraison du mat\xe9riel K2). Garanties confirm\xe9es : 25 ans PI\xc8CES + MAIN-D'\u0152UVRE + D\xc9PLACEMENT, 30 ans usure panneaux \xe0 87,4 % (0,4 %/an), fiche DMEGC fournie (IEC 61215 + 61730), d\xe9lai d'intervention SAV 72 h. \u26a0\ufe0f Le devis mentionne \xab garantie produit \xe0 vie \xbb alors que la fiche DMEGC dit 25 ans \u2192 faire corriger par \xe9crit (25 ans). POSE : couvreurs 100 % de l'entreprise, SANS sous-traitance, SAV g\xe9r\xe9 en interne \u2192 \xe0 faire confirmer par \xe9crit. \xc9volutivit\xe9 confirm\xe9e : micro-onduleurs, batterie AC ajoutable \xab en fin de course \xbb sans c\xe2ble suppl\xe9mentaire, +1 micro-onduleur par 2 panneaux ajout\xe9s. Prime : \xab plus de prime depuis mars 2026 \xbb (l'arr\xeat\xe9 officiel date du 1er juin 2026 \u2014 peu importe, prime = 0). \u26a0\ufe0f Preuve Tier 1 fournie = capture d'\xe9cran CHATGPT, pas une source BloombergNEF \u2192 acceptable en premi\xe8re approche (DMEGC est vraisemblablement Tier 1) mais exiger un lien dat\xe9 BNEF pour faire valoir le classement. Reste \xe0 obtenir : monitoring (application, gratuit \xe0 vie ?), r\xe9f\xe9rence du certificat RGE/QualiPV, prix ferme 24 mois de l'option batterie, \xe9ch\xe9ancier de paiement conforme."
    },
    "checks": {}
   },
@@ -268,7 +280,7 @@ const SEED = {
     "batteriePrevue": "Non pr\u00e9vue",
     "optionsCachees": "Aucune (confirm\u00e9 par \u00e9crit)",
     "acompte": "1880.87",
-    "notesSuivi": "\u26a0\ufe0f TVA AFFICH\u00c9E EN SC\u00c9NARIO PESSIMISTE (20 %, applicable \u00e0 partir du 01/12/2026 selon Hellio). Si vous signez AVANT cette \u00e9ch\u00e9ance, le devis reste \u00e0 5,5 % (5 512 \u20ac) ; le taux l\u00e9gal \u00e0 3 kWc sur logement de plus de 2 ans est 10 % (5 747 \u20ac) → remettre la valeur r\u00e9elle dans le champ TVA apr\u00e8s \u00e9change avec Hellio. PRIX AUSSI RECALCUL\u00c9 en cons\u00e9quence : 6 269,57 \u20ac TTC (2,09 \u20ac/Wc), acompte 30 % = 1 880,87 \u20ac. Pour revenir au devis sign\u00e9 avant le 01/12/2026 : TVA = 5,5 %, prix = 5 512 \u20ac, acompte = 1 653,60 \u20ac. --- R\u00e9ponses de Corentin PROST (30/11/2026) : d\u00e9lai 3 mois max signature\u2192pose (d\u00e9pend mairie/fournisseurs), aucune p\u00e9nalit\u00e9 de retard pr\u00e9vue. Panneaux Jinko Tiger Neo 54HL4M-BDV : fiche technique fournie (IEC 61215:2021 + IEC 61730:2023), garantie 25 ans pi\u00e8ces / 30 ans rendement, lin\u00e9aire 1 % an 1 puis 0,40 %/an soit 87,4 % \u00e0 30 ans, pas d'extension. \u26a0\ufe0f Tier 1 BNEF : la fiche technique ne le prouve pas \u2192 exiger une source dat\u00e9e BNEF. Micro-onduleurs ATMOC garantis 25 ans PI\u00c8CES + MAIN-D'\u0152UVRE + D\u00c9PLACEMENT, sans extension. Pose couverte par la d\u00e9cennale ; en cas de probl\u00e8me, c'est le partenaire qui doit remettre le chantier en conformit\u00e9. \u26a0\ufe0f SOUS-TRAITANCE CONFIRM\u00c9E : chantier r\u00e9alis\u00e9 par AquaClim Service (Lorient) ; Hellio \u00ab porte les garanties \u00bb (si AquaClim dispara\u00eet, Hellio doit trouver un autre partenaire) \u2192 exiger les qualifications RGE + attestations d\u00e9cennale/RC pro d'AQUACLIM elle-m\u00eame, et le num\u00e9ro de la qualification QUALIBAT (5912/5913 PROB photovolta\u00efque). Certificat QUALIBAT Hellio fourni : valable seulement jusqu'au 02/12/2026 \u2192 exiger le renouvellement AVANT signature. Attestations Generali : RC pro + d\u00e9cennale, photovolta\u00efque explicitement couvert, validit\u00e9 26/06/2026 \u2192 31/12/2026 (courte : v\u00e9rifier le renouvellement au moment de la pose). Monitoring Atmozen gratuit (production, autoconsommation, \u00e9tat par panneau et par micro-onduleur). Surimpos\u00e9 (choix anti-infiltration), fixations K2 Systems, TPE \u00e0 confirmer en visite technique, garantie \u00e9tanch\u00e9it\u00e9 = d\u00e9cennale. D\u00e9marches toutes incluses (CONSUEL, EDF OA, Enedis, mairie). \u26a0\ufe0f TVA 5,5 % au devis mais urgence commerciale : \u00ab possible que jusqu'\u00e0 demain, sinon devis \u00e0 20 % \u00bb. \u00c0 relativiser : \u00e0 3 kWc sur logement de plus de 2 ans, le taux l\u00e9gal est 10 % ; le 5,5 % n'existe que si un syst\u00e8me de pilotage/EMS est install\u00e9 \u2192 exiger par \u00e9crit le taux l\u00e9gal appliqu\u00e9 et son fondement. Batteries AC ajoutables d\u00e8s maintenant ou plus tard, \u00ab aucun impact sur les garanties \u00bb ; panneaux ajoutables via micro-onduleurs suppl\u00e9mentaires. Emplacement batterie + passage de c\u00e2bles \u00e0 d\u00e9finir en visite technique \u2192 faire inscrire au devis avant signature. \u00c9ch\u00e9ancier : 30 % \u00e0 l'accord mairie, 70 % fin de chantier. Devis cl\u00e9 en main, visite technique de v\u00e9rification pr\u00e9vue. R\u00e9f\u00e9rences clients promises sur demande. CONFIRMATION (30/11/2026) : \u00e0 partir du 01/12/2026, Hellio repasse le devis en TVA 20 % si pas de signature avant. \u26a0\ufe0f URGENCE COMMERCIALE \u2014 ne pas d\u00e9cider sous pression : \u00e0 3 kWc sur logement de plus de 2 ans, le taux l\u00e9gal de r\u00e9f\u00e9rence est 10 % (le 5,5 % suppose un syst\u00e8me de pilotage/EMS) → un passage \u00e0 20 % est contestable, le demander par \u00e9crit. Impact chiffr\u00e9 (HT 5 224,64 \u20ac) : 5,5 % = 5 512 \u20ac (1,84 \u20ac/Wc) ; 10 % = 5 747 \u20ac (+235 \u20ac, 1,92 \u20ac/Wc) ; 20 % = 6 270 \u20ac (+758 \u20ac, 2,09 \u20ac/Wc, encore comp\u00e9titif face \u00e0 Artyseo 2,10 \u20ac/Wc). \u26a0\ufe0f Co\u00efncidence \u00e0 noter : le QUALIBAT fourni expire le 02/12/2026, exactement au moment de la pr\u00e9tendue \u00ab \u00e9ch\u00e9ance TVA \u00bb → exiger le certificat RGE renouvel\u00e9 et les attestations d'AquaClim AVANT toute signature, quel que soit le taux."
+    "notesSuivi": "\u26a0\ufe0f TVA AFFICH\u00c9E EN SC\u00c9NARIO PESSIMISTE (20 %, applicable \u00e0 partir du 01/12/2026 selon Hellio). Si vous signez AVANT cette \u00e9ch\u00e9ance, le devis reste \u00e0 5,5 % (5 512 \u20ac) ; le taux l\u00e9gal \u00e0 3 kWc sur logement de plus de 2 ans est 10 % (5 747 \u20ac) → remettre la valeur r\u00e9elle dans le champ TVA apr\u00e8s \u00e9change avec Hellio. PRIX AUSSI RECALCUL\u00c9 en cons\u00e9quence : 6 269,57 \u20ac TTC (2,09 \u20ac/Wc), acompte 30 % = 1 880,87 \u20ac. Pour revenir au devis sign\u00e9 avant le 01/12/2026 : TVA = 5,5 %, prix = 5 512 \u20ac, acompte = 1 653,60 \u20ac. --- R\u00e9ponses de Corentin PROST (30/11/2026) : d\u00e9lai 3 mois max signature\u2192pose (d\u00e9pend mairie/fournisseurs), aucune p\u00e9nalit\u00e9 de retard pr\u00e9vue. Panneaux Jinko Tiger Neo 54HL4M-BDV : fiche technique fournie (IEC 61215:2021 + IEC 61730:2023), garantie 25 ans pi\u00e8ces / 30 ans rendement, lin\u00e9aire 1 % an 1 puis 0,40 %/an soit 87,4 % \u00e0 30 ans, pas d'extension. \u26a0\ufe0f Tier 1 BNEF : la fiche technique ne le prouve pas \u2192 exiger une source dat\u00e9e BNEF. Micro-onduleurs ATMOC garantis 25 ans PI\u00c8CES + MAIN-D'\u0152UVRE + D\u00c9PLACEMENT, sans extension. Pose couverte par la d\u00e9cennale ; en cas de probl\u00e8me, c'est le partenaire qui doit remettre le chantier en conformit\u00e9. \u26a0\ufe0f SOUS-TRAITANCE CONFIRM\u00c9E : chantier r\u00e9alis\u00e9 par AquaClim Service (Lorient) ; Hellio \u00ab porte les garanties \u00bb (si AquaClim dispara\u00eet, Hellio doit trouver un autre partenaire) \u2192 exiger les qualifications RGE + attestations d\u00e9cennale/RC pro d'AQUACLIM elle-m\u00eame, et le num\u00e9ro de la qualification QUALIBAT (5912/5913 PROB photovolta\u00efque). Certificat QUALIBAT Hellio fourni : valable seulement jusqu'au 02/12/2026 \u2192 exiger le renouvellement AVANT signature. Attestations Generali : RC pro + d\u00e9cennale, photovolta\u00efque explicitement couvert, validit\u00e9 26/06/2026 \u2192 31/12/2026 (courte : v\u00e9rifier le renouvellement au moment de la pose). Monitoring Atmozen gratuit (production, autoconsommation, \u00e9tat par panneau et par micro-onduleur). Surimpos\u00e9 (choix anti-infiltration), fixations K2 Systems, TPE \u00e0 confirmer en visite technique, garantie \u00e9tanch\u00e9it\u00e9 = d\u00e9cennale. D\u00e9marches toutes incluses (CONSUEL, EDF OA, Enedis, mairie). \u26a0\ufe0f TVA 5,5 % au devis mais urgence commerciale : \u00ab possible que jusqu'\u00e0 demain, sinon devis \u00e0 20 % \u00bb. \u00c0 relativiser : \u00e0 3 kWc sur logement de plus de 2 ans, le taux l\u00e9gal est 10 % ; le 5,5 % n'existe que si un syst\u00e8me de pilotage/EMS est install\u00e9 \u2192 exiger par \u00e9crit le taux l\u00e9gal appliqu\u00e9 et son fondement. Batteries AC ajoutables d\u00e8s maintenant ou plus tard, \u00ab aucun impact sur les garanties \u00bb ; panneaux ajoutables via micro-onduleurs suppl\u00e9mentaires. Emplacement batterie + passage de c\u00e2bles \u00e0 d\u00e9finir en visite technique \u2192 faire inscrire au devis avant signature. \u00c9ch\u00e9ancier : 30 % \u00e0 l'accord mairie, 70 % fin de chantier. Devis cl\u00e9 en main, visite technique de v\u00e9rification pr\u00e9vue. R\u00c9F\u00c9RENCE CLIENT fournie (01/12/2026) : M. VERGER, Ploemeur (~20 km), 3 kWc install\u00e9 en 2024 par le M\u00caME partenaire (AquaClim), t\u00e9l. 06 08 02 53 47 (appeler en d\u00e9but d'apr\u00e8s-midi). Questions \u00e0 poser : qualit\u00e9 de la pose et de l'\u00e9quipe AquaClim, d\u00e9lais r\u00e9els, SAV, production constat\u00e9e vs estim\u00e9e, \u00e9tanch\u00e9it\u00e9 toiture apr\u00e8s 2 ans. R\u00e9f\u00e9rences clients promises sur demande. CONFIRMATION (30/11/2026) : \u00e0 partir du 01/12/2026, Hellio repasse le devis en TVA 20 % si pas de signature avant. \u26a0\ufe0f URGENCE COMMERCIALE \u2014 ne pas d\u00e9cider sous pression : \u00e0 3 kWc sur logement de plus de 2 ans, le taux l\u00e9gal de r\u00e9f\u00e9rence est 10 % (le 5,5 % suppose un syst\u00e8me de pilotage/EMS) → un passage \u00e0 20 % est contestable, le demander par \u00e9crit. Impact chiffr\u00e9 (HT 5 224,64 \u20ac) : 5,5 % = 5 512 \u20ac (1,84 \u20ac/Wc) ; 10 % = 5 747 \u20ac (+235 \u20ac, 1,92 \u20ac/Wc) ; 20 % = 6 270 \u20ac (+758 \u20ac, 2,09 \u20ac/Wc, encore comp\u00e9titif face \u00e0 Artyseo 2,10 \u20ac/Wc). \u26a0\ufe0f Co\u00efncidence \u00e0 noter : le QUALIBAT fourni expire le 02/12/2026, exactement au moment de la pr\u00e9tendue \u00ab \u00e9ch\u00e9ance TVA \u00bb → exiger le certificat RGE renouvel\u00e9 et les attestations d'AquaClim AVANT toute signature, quel que soit le taux."
    },
    "checks": {}
   },
@@ -282,7 +294,7 @@ const SEED = {
 };
 
 
-const STORE_KEY = "pv-comparateur-v8";
+const STORE_KEY = "pv-comparateur-v9";
 let state = load();
 let selectedId = state.proposals.length ? state.proposals[0].id : null;
 
