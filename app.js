@@ -248,39 +248,39 @@ const SEED = {
   {
    "id": "hellio",
    "name": "Hellio",
-      "vals": {
-    "dateDevis": "19/11/2026",
-    "prixTTC": "6269.57",
+         "vals": {
+    "dateDevis": "30/11/2026",
+    "prixTTC": "5998.99",
     "mode": "Achat",
     "delai": "12",
-    "panneauMarque": "Jinko Solar",
-    "panneauModele": "Tiger Neo 54HL4M-BDV",
+    "panneauMarque": "DualSun",
+    "panneauModele": "Flash 500 Glass-Glass TOPCon 2.0",
     "panneauWc": "500",
     "nbPanneaux": "6",
     "tier1": "Oui",
-    "garProduit": "25",
-    "garPerfPct": "87.4",
+    "garProduit": "30",
+    "garPerfPct": "",
     "garPerfAns": "30",
     "ondType": "Micro-onduleurs",
-    "ondMarque": "ATMOC",
-    "ondModele": "MI-1000-2M",
+    "ondMarque": "ATMOCE",
+    "ondModele": "MI-1000-2M (2 MPPT)",
     "garOnduleur": "25",
     "garMainOeuvre": "25",
     "monitoring": "Application incluse, gratuite",
     "poseInterne": "Sous-traitance",
-    "rge": "Oui + num\u00e9ro fourni",
+    "rge": "Oui + num\xe9ro fourni",
     "assurance": "Attestations jointes au devis",
-    "poseType": "Surimpos\u00e9",
+    "poseType": "Surimpos\xe9",
     "fixationMarque": "K2 Systems",
-    "TPE": "Non pr\u00e9cis\u00e9",
+    "TPE": "Non pr\xe9cis\xe9",
     "demarches": "Tout inclus (CONSUEL, EDF OA, Enedis, mairie)",
-    "primeChiffree": "Non pr\u00e9cis\u00e9",
+    "primeChiffree": "Autoconsommation avec vente du surplus (contrat 20 ans chiffr\xe9)",
     "tvaTaux": "20 %",
     "ondHybride": "Batterie AC ajoutable plus tard",
-    "batteriePrevue": "Non pr\u00e9vue",
-    "optionsCachees": "Aucune (confirm\u00e9 par \u00e9crit)",
-    "acompte": "1880.87",
-    "notesSuivi": "\u26a0\ufe0f TVA AFFICH\u00c9E EN SC\u00c9NARIO PESSIMISTE (20 %, applicable \u00e0 partir du 01/12/2026 selon Hellio). Si vous signez AVANT cette \u00e9ch\u00e9ance, le devis reste \u00e0 5,5 % (5 512 \u20ac) ; le taux l\u00e9gal \u00e0 3 kWc sur logement de plus de 2 ans est 10 % (5 747 \u20ac) → remettre la valeur r\u00e9elle dans le champ TVA apr\u00e8s \u00e9change avec Hellio. PRIX AUSSI RECALCUL\u00c9 en cons\u00e9quence : 6 269,57 \u20ac TTC (2,09 \u20ac/Wc), acompte 30 % = 1 880,87 \u20ac. Pour revenir au devis sign\u00e9 avant le 01/12/2026 : TVA = 5,5 %, prix = 5 512 \u20ac, acompte = 1 653,60 \u20ac. --- R\u00e9ponses de Corentin PROST (30/11/2026) : d\u00e9lai 3 mois max signature\u2192pose (d\u00e9pend mairie/fournisseurs), aucune p\u00e9nalit\u00e9 de retard pr\u00e9vue. Panneaux Jinko Tiger Neo 54HL4M-BDV : fiche technique fournie (IEC 61215:2021 + IEC 61730:2023), garantie 25 ans pi\u00e8ces / 30 ans rendement, lin\u00e9aire 1 % an 1 puis 0,40 %/an soit 87,4 % \u00e0 30 ans, pas d'extension. \u26a0\ufe0f Tier 1 BNEF : la fiche technique ne le prouve pas \u2192 exiger une source dat\u00e9e BNEF. Micro-onduleurs ATMOC garantis 25 ans PI\u00c8CES + MAIN-D'\u0152UVRE + D\u00c9PLACEMENT, sans extension. Pose couverte par la d\u00e9cennale ; en cas de probl\u00e8me, c'est le partenaire qui doit remettre le chantier en conformit\u00e9. \u26a0\ufe0f SOUS-TRAITANCE CONFIRM\u00c9E : chantier r\u00e9alis\u00e9 par AquaClim Service (Lorient) ; Hellio \u00ab porte les garanties \u00bb (si AquaClim dispara\u00eet, Hellio doit trouver un autre partenaire) \u2192 exiger les qualifications RGE + attestations d\u00e9cennale/RC pro d'AQUACLIM elle-m\u00eame, et le num\u00e9ro de la qualification QUALIBAT (5912/5913 PROB photovolta\u00efque). Certificat QUALIBAT Hellio fourni : valable seulement jusqu'au 02/12/2026 \u2192 exiger le renouvellement AVANT signature. Attestations Generali : RC pro + d\u00e9cennale, photovolta\u00efque explicitement couvert, validit\u00e9 26/06/2026 \u2192 31/12/2026 (courte : v\u00e9rifier le renouvellement au moment de la pose). Monitoring Atmozen gratuit (production, autoconsommation, \u00e9tat par panneau et par micro-onduleur). Surimpos\u00e9 (choix anti-infiltration), fixations K2 Systems, TPE \u00e0 confirmer en visite technique, garantie \u00e9tanch\u00e9it\u00e9 = d\u00e9cennale. D\u00e9marches toutes incluses (CONSUEL, EDF OA, Enedis, mairie). \u26a0\ufe0f TVA 5,5 % au devis mais urgence commerciale : \u00ab possible que jusqu'\u00e0 demain, sinon devis \u00e0 20 % \u00bb. \u00c0 relativiser : \u00e0 3 kWc sur logement de plus de 2 ans, le taux l\u00e9gal est 10 % ; le 5,5 % n'existe que si un syst\u00e8me de pilotage/EMS est install\u00e9 \u2192 exiger par \u00e9crit le taux l\u00e9gal appliqu\u00e9 et son fondement. Batteries AC ajoutables d\u00e8s maintenant ou plus tard, \u00ab aucun impact sur les garanties \u00bb ; panneaux ajoutables via micro-onduleurs suppl\u00e9mentaires. Emplacement batterie + passage de c\u00e2bles \u00e0 d\u00e9finir en visite technique \u2192 faire inscrire au devis avant signature. \u00c9ch\u00e9ancier : 30 % \u00e0 l'accord mairie, 70 % fin de chantier. Devis cl\u00e9 en main, visite technique de v\u00e9rification pr\u00e9vue. R\u00c9F\u00c9RENCE CLIENT fournie (01/12/2026) : M. VERGER, Ploemeur (~20 km), 3 kWc install\u00e9 en 2024 par le M\u00caME partenaire (AquaClim), t\u00e9l. 06 08 02 53 47 (appeler en d\u00e9but d'apr\u00e8s-midi). Questions \u00e0 poser : qualit\u00e9 de la pose et de l'\u00e9quipe AquaClim, d\u00e9lais r\u00e9els, SAV, production constat\u00e9e vs estim\u00e9e, \u00e9tanch\u00e9it\u00e9 toiture apr\u00e8s 2 ans. R\u00e9f\u00e9rences clients promises sur demande. CONFIRMATION (30/11/2026) : \u00e0 partir du 01/12/2026, Hellio repasse le devis en TVA 20 % si pas de signature avant. \u26a0\ufe0f URGENCE COMMERCIALE \u2014 ne pas d\u00e9cider sous pression : \u00e0 3 kWc sur logement de plus de 2 ans, le taux l\u00e9gal de r\u00e9f\u00e9rence est 10 % (le 5,5 % suppose un syst\u00e8me de pilotage/EMS) → un passage \u00e0 20 % est contestable, le demander par \u00e9crit. Impact chiffr\u00e9 (HT 5 224,64 \u20ac) : 5,5 % = 5 512 \u20ac (1,84 \u20ac/Wc) ; 10 % = 5 747 \u20ac (+235 \u20ac, 1,92 \u20ac/Wc) ; 20 % = 6 270 \u20ac (+758 \u20ac, 2,09 \u20ac/Wc, encore comp\u00e9titif face \u00e0 Artyseo 2,10 \u20ac/Wc). \u26a0\ufe0f Co\u00efncidence \u00e0 noter : le QUALIBAT fourni expire le 02/12/2026, exactement au moment de la pr\u00e9tendue \u00ab \u00e9ch\u00e9ance TVA \u00bb → exiger le certificat RGE renouvel\u00e9 et les attestations d'AquaClim AVANT toute signature, quel que soit le taux."
+    "batteriePrevue": "Non pr\xe9vue",
+    "optionsCachees": "\xc0 creuser",
+    "acompte": "1799.70",
+    "notesSuivi": "NOUVELLE OFFRE du 30/11/2026 (devis DEV9504 revente surplus / DEV9501 batterie virtuelle, visite technique faite le 29/11/2026) : panneaux DUALSUN Flash 500 Glass-Glass TOPCon 2.0 (fabricant fran\xe7ais - Marseille) x6 = 3 kWc, micro-onduleurs ATMOCE MI-1000-2M x3, assistant de gestion d'\xe9nergie Shelly inclus (100 \u20ac HT), fixations K2, coffret AC 3k. \u2705 GARANTIES DUALSUN : 30 ans produit + 30 ans performance (% de puissance restant \xe0 faire confirmer - demander le graphique exact). Micros ATMOCE garantis 25 ans (pi\xe8ces + MO + d\xe9placement, r\xe9ponses pr\xe9c\xe9dentes). PRIX : 5 998,99 \u20ac TTC (HT 4 999,16 \u20ac, TVA 20 % = 999,83 \u20ac, remise commerciale -909,17 \u20ac \xab valable jusqu'au 30 novembre inclus \xbb alors que le devis est \xe9mis le 30/11 et valable jusqu'au 30/12 \u2192 AMBIGU\xcfT\xc9 \xc0 LEVER : la remise est-elle acquise ?). \u26a0\ufe0f Ligne \xab mise en conformit\xe9 pente de toit > 35\xb0 : 400 \u20ac \xbb : votre toit est \xe0 40\xb0 \u2192 cette ligne s'applique, v\xe9rifier qu'elle est bien incluse dans le prix et qu'aucun suppl\xe9ment ne viendra apr\xe8s la visite technique. \u26a0\ufe0f TVA 20 % \u2192 CONTESTER : logement 2022 + 3 kWc = 10 % l\xe9gal, soit 5 499,08 \u20ac (+499 \u20ac d'\xe9cart) ; l'EMS Shelly pourrait justifier le 5,5 % (5 274,11 \u20ac) mais un simple assistant de pilotage ne suffit peut-\xeatre pas - demander le fondement par \xe9crit. VARIANTE A (DEV9504) : autoconsommation avec revente du surplus, taux d'autoconsommation simul\xe9 45 % (16,9 % direct + 28,4 % via pilotage Shelly), revente 54,7 %, rachat simul\xe9 \xe0 0,011 \u20ac/kWh seulement (notre hypoth\xe8se est 0,04 \u20ac/kWh \u2192 v\xe9rifier le tarif EDF OA r\xe9el, l'\xe9cart change le calcul). VARIANTE B (DEV9501) : batterie virtuelle UrbanSolar \xe0 1 \u20ac/kWc/mois + frais d'acheminement (0 \u20ac la 1re ann\xe9e ?) - comparer avec une vraie batterie physique dans l'onglet Batterie. Production estim\xe9e Hellio : 3 859 kWh/an (1 286 kWh/kWc) - optimiste vs notre hypoth\xe8se prudente 1 200 (3 600 kWh). \u26a0\ufe0f Leur simulation int\xe8gre une inflation \xe9lectricit\xe9 de +6 %/an qui gonfle les \xe9conomies affich\xe9es (gain 20 ans 7 996 \u20ac, ROI 11,3 ans) - lire ces chiffres avec prudence. D\xe9cennale Generali n\xb0 AU410175. \xc9ch\xe9ancier : acompte 30 % (1 799,70 \u20ac) vers\xe9 APR\xc8S l'accord de la mairie, solde \xe0 la fin du chantier (conforme). Devis valable jusqu'au 30/12/2026. --- R\xc9PONSES PR\xc9C\xc9DENTES (30/11) toujours valables : d\xe9lai 3 mois max signature\u2192pose ; pose couverte par la d\xe9cennale ; SOUS-TRAITANCE CONFIRM\xc9E : partenaire AquaClim Service (Lorient) r\xe9alise le chantier, Hellio porte les garanties (relais si le partenaire dispara\xeet) \u2192 exiger les qualifications + attestations d'AquaClim elle-m\xeame ; monitoring Atmoce/Atmozen gratuit (production, autoconsommation, \xe9tat par panneau) ; surimpos\xe9, fixations K2 ; garantie \xe9tanch\xe9it\xe9 = d\xe9cennale ; d\xe9marches toutes incluses ; batteries AC ajoutables plus tard sans impact garanties ; panneaux ajoutables via micro-onduleurs suppl\xe9mentaires. R\xc9F\xc9RENCE CLIENT : M. VERGER, Ploemeur (~20 km), 3 kWc pos\xe9 en 2024 par le M\xcaME partenaire AquaClim, t\xe9l. 06 08 02 53 47 (appeler en d\xe9but d'apr\xe8s-midi). \u26a0\ufe0f Visite technique du 29/11/2026 r\xe9alis\xe9e \u2192 DEMANDER LE COMPTE-RENDU \xc9CRIT (syst\xe8me TPE retenu, emplacement batterie, faisabilit\xe9 pente 40\xb0). Reste \xe0 obtenir : % de performance DualSun \xe0 30 ans, classement Tier 1 DualSun document\xe9, tarif EDF OA r\xe9el chiffr\xe9 au contrat, compte-rendu de visite technique."
    },
    "checks": {}
   },
@@ -294,7 +294,7 @@ const SEED = {
 };
 
 
-const STORE_KEY = "pv-comparateur-v10";
+const STORE_KEY = "pv-comparateur-v11";
 let state = load();
 let selectedId = state.proposals.length ? state.proposals[0].id : null;
 
