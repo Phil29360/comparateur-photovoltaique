@@ -286,15 +286,49 @@ const SEED = {
   },
   {
    "id": "edf (en ",
-   "name": "EDF (en attente)",
-   "vals": {},
+   "name": "EDF Solutions Solaire",
+   "vals": {
+    "dateDevis": "19/12/2026",
+    "prixTTC": "9990",
+    "mode": "Achat",
+    "delai": "13",
+    "panneauMarque": "LONGI (EcoLife)",
+    "panneauModele": "LR7-60HVB 525 Wc (HPBC 2.0)",
+    "panneauWc": "525",
+    "nbPanneaux": "6",
+    "tier1": "Oui",
+    "garProduit": "25",
+    "garPerfPct": "",
+    "garPerfAns": "30",
+    "ondType": "Onduleur central (string)",
+    "ondMarque": "Huawei",
+    "ondModele": "SUN2000-3K-LB0 (3 300 VA)",
+    "ondPac": "3",
+    "garOnduleur": "25",
+    "garMainOeuvre": "25",
+    "monitoring": "",
+    "poseInterne": "",
+    "rge": "",
+    "assurance": "",
+    "poseType": "Surimpos\xe9",
+    "fixationMarque": "",
+    "TPE": "",
+    "demarches": "Tout inclus (CONSUEL, EDF OA, Enedis, mairie)",
+    "primeChiffree": "Non pr\xe9cis\xe9",
+    "tvaTaux": "20 %",
+    "ondHybride": "\xc0 pr\xe9ciser",
+    "batteriePrevue": "Non pr\xe9vue",
+    "optionsCachees": "\xc0 creuser",
+    "acompte": "",
+    "notesSuivi": "Devis n\xb0 1797679344889 du 19/12/2026 - offre \xab Mon Projet Solaire Toiture 7.0 Performance \xbb. Mat\xe9riel : 6 x LONGI LR7-60HVB 525 Wc = 3,15 kWc (panneau EcoLife EDF, technologie HPBC 2.0 \xe0 contact arri\xe8re, excellent comportement \xe0 l'ombrage, r\xe9sistance gr\xeale 40 mm, rendement ~23 %) ; onduleur central HUAWEI SUN2000-3K-LB0 (3 300 VA) + OPTION 6 optimiseurs Huawei MERC-600W ; gestionnaire d'autoconsommation YUZE inclus (afficheur compatible compteur communicant). PRIX : 9 990,00 \u20ac TTC \xe0 financer en apport personnel (TVA 20 % = HT 8 325 \u20ac) - soit 3,17 \u20ac/Wc : bien au-dessus d'Artyseo (2,10) et Hellio (2,00). TVA 20 % ICI L\xc9GITIME car 3,15 kWc > 3 kWc (le taux de 10 % exige \u2264 3 kWc). MAIS le 5,5 % est possible jusqu'\xe0 9 kWc SI un syst\xe8me de pilotage/EMS est install\xe9 : EDF inclut le gestionnaire YUZE \u2192 DEMANDER l'application du 5,5 % = 8 782,88 \u20ac (\xe9conomie ~1 207 \u20ac). Alternative : demander une variante 6 x 500 Wc = 3,00 kWc pour le 10 % (9 157,50 \u20ac). Garanties annonc\xe9es : 30 ans performance (modules), 25 ans onduleur + optimiseurs, garantie mat\xe9riel pi\xe8ces + main-d'\u0153uvre + d\xe9placement. Garantie produit LONGI \xe0 confirmer (25 ans usuel). D\xe9lais : moyenne 95 jours commande\u2192installation ; d\xe9marches 4 mois max apr\xe8s signature ; installation 5 mois max apr\xe8s lev\xe9e des conditions suspensives (jusqu'\xe0 9 mois dans le pire cas - le plus lent des 5). Pose surimpos\xe9e, d\xe9marches toutes incluses (mairie, raccordement, CONSUEL), contrat conclu sous r\xe9serve d'une connexion internet le jour de l'installation. Contrat de maintenance possible avec l'installateur apr\xe8s l'installation. Reste \xe0 obtenir : qui pose (salari\xe9s ou sous-traitance ?), \xe9ch\xe9ancier de paiement d\xe9taill\xe9 (acompte ?), garantie produit LONGI exacte + % de performance \xe0 30 ans, monitoring (application Huawei FusionSolar ? gratuite \xe0 vie ?), compatibilit\xe9 batterie future (SUN2000-3K-LB0 n'est pas hybride : quel sc\xe9nario pour une batterie dans 2-3 ans ?), r\xe9f\xe9rence RGE + attestations d'assurance de l'installateur. \u26a0\ufe0f La doc mentionne une batterie en \xe9quipement compl\xe9mentaire (non chiffr\xe9e dans ce devis) : faire chiffrer l'option. Impression g\xe9n\xe9rale : offre premium bien construite (LONGI + optimiseurs + 25 ans onduleur) mais ch\xe8re - \xe0 conserver comme marge de n\xe9gociation face \xe0 Artyseo/Hellio."
+   },
    "checks": {}
   }
  ]
 };
 
 
-const STORE_KEY = "pv-comparateur-v12";
+const STORE_KEY = "pv-comparateur-v13";
 let state = load();
 let selectedId = state.proposals.length ? state.proposals[0].id : null;
 
