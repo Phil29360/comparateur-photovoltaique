@@ -328,7 +328,7 @@ const SEED = {
 };
 
 
-const STORE_KEY = "pv-comparateur-v14";
+const STORE_KEY = "pv-comparateur-v15";
 let state = load();
 let selectedId = state.proposals.length ? state.proposals[0].id : null;
 
@@ -394,10 +394,10 @@ function scoreMateriel(p){
   const brand = (v.panneauMarque || "").toLowerCase();
   let sPan = 55;
   if(v.tier1 === "Documenté (preuve datée fournie)") sPan = 92;
-  else if(PREMIUM_PANELS.some(b => brand.indexOf(b) !== -1)) sPan = 88;
   else if(v.tier1 === "Oui") sPan = 78;
-  else if(TIER1_PANELS.some(b => brand.indexOf(b) !== -1)) sPan = 74;
   else if(v.tier1 === "Non") sPan = 35;
+  else if(PREMIUM_PANELS.some(b => brand.indexOf(b) !== -1)) sPan = 88;
+  else if(TIER1_PANELS.some(b => brand.indexOf(b) !== -1)) sPan = 74;
   const ib = ((v.ondMarque || "") + " " + (v.ondModele || "")).toLowerCase();
   let sInv = 40;
   if(ib.indexOf("enphase") !== -1) sInv = 96;
