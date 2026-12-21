@@ -20,7 +20,7 @@ Application locale (un seul dossier, sans installation, sans serveur) pour analy
 |---|---|---|
 | Productivité | 1 200 kWh/kWc/an | Finistère (plage réaliste 1 150 – 1 250), plein sud, pente 40° |
 | Prix électricité | 0,28 €/kWh TTC | Tarif réel constaté sur la facture (Clohars-Carnoët) |
-| Rachat du surplus | 0,01 €/kWh | Tarif EDF OA confirmé par EDF (déc. 2026), révisé chaque trimestre |
+| Rachat du surplus | 0,011 €/kWh | Tarif EDF OA unifié ≤ 100 kWc (EDF + Hello Watt, déc. 2026), indexé 2 %/an sur 20 ans, max 1,6 c€/kWh |
 | Consommation annuelle | 4 000 kWh (réel 3 970 kWh / 1 086 €) | Valeur par défaut du profil |
 | Prime autoconsommation | 0 €/kWc | SUPPRIMÉE par l'arrêté S21 du 1er juin 2026 (sauf DCR déposées avant le 5 juin 2026) |
 | Autoconsommation sans batterie | 30 % | 2 personnes + PAC (à recaler sur les relevés Linky) |

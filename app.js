@@ -19,7 +19,7 @@ const DEFAULT_PROFILE = {
 const DEFAULT_PARAMS = {
   productivite: 1200,
   prixElec: 0.28,
-  rachatSurplus: 0.01,
+  rachatSurplus: 0.011,
   primeUnit: 0,
   tacSansBatterie: 30,
   tacAvecBatterie: 60,
@@ -71,7 +71,7 @@ const PROPOSAL_FIELDS = [
   ]},
   { sec: "Administratif & contrats", fields: [
     { k: "demarches", l: "Démarches administratives", t: "select", o: ["", "Tout inclus (CONSUEL, EDF OA, Enedis, mairie)", "Partiellement inclus", "Non inclus"], q: "qui prend en charge : l'attestation CONSUEL, le contrat EDF OA (rachat du surplus + prime), le raccordement Enedis et la déclaration préalable en mairie ?" },
-    { k: "primeChiffree", l: "Régime de revente (EDF OA)", t: "select", o: ["", "Autoconsommation avec vente du surplus (contrat 20 ans chiffré)", "Vente totale", "Non précisé"], q: "la prime à l'autoconsommation a été supprimée par l'arrêté S21 du 1er juin 2026. Le contrat EDF OA prévu est-il bien l'autoconsommation avec vente du surplus, au tarif en vigueur (≈ 1 c€/kWh (confirmé par EDF, déc. 2026), garanti 20 ans) ? Merci de chiffrer le tarif d'achat du surplus dans le devis." },
+    { k: "primeChiffree", l: "Régime de revente (EDF OA)", t: "select", o: ["", "Autoconsommation avec vente du surplus (contrat 20 ans chiffré)", "Vente totale", "Non précisé"], q: "la prime à l'autoconsommation a été supprimée par l'arrêté S21 du 1er juin 2026. Le contrat EDF OA prévu est-il bien l'autoconsommation avec vente du surplus, au tarif en vigueur (≈ 1,1 c€/kWh, unifié ≤ 100 kWc (confirmé EDF + Hello Watt, déc. 2026), indexé 2 %/an sur 20 ans (max 1,6 c€/kWh), garanti 20 ans) ? Merci de chiffrer le tarif d'achat du surplus dans le devis." },
     { k: "tvaTaux", l: "TVA appliquée", t: "select", o: ["", "5,5 %", "10 %", "20 %"], q: "quel taux de TVA s'applique, et est-il cohérent avec la puissance installée et l'ancienneté du logement ?" }
   ]},
   { sec: "Batterie & évolutivité", fields: [
@@ -328,7 +328,7 @@ const SEED = {
 };
 
 
-const STORE_KEY = "pv-comparateur-v17";
+const STORE_KEY = "pv-comparateur-v18";
 let state = load();
 let selectedId = state.proposals.length ? state.proposals[0].id : null;
 
@@ -565,7 +565,7 @@ function renderProfil(){
     + '<li><b>Ordres de grandeur</b> : 3 kWc → ~' + p3 + ' kWh/an · 6 kWc → ~' + p6 + ' kWh/an (≈ ' + pct6 + ' % de votre consommation) · 9 kWc → ~' + p9 + ' kWh/an.</li>'
     + '<li><b>Recommandation</b> : pour 2 personnes sans VE ni piscine, la zone 3 à 6 kWc est la plus rationnelle. Au-delà, vous produisez surtout du surplus revendu ≈ ' + (state.params.rachatSurplus * 100).toFixed(1) + ' c€/kWh : rentable, mais moins que l’autoconsommation. Une puissance supérieure ne se justifie vraiment que si un véhicule électrique arrive plus tard — auquel cas exigez justement l’évolutivité.</li>'
     + '<li><b>Batterie</b> : pour 2 personnes, ≈ ' + state.params.batterieCible + ' kWh suffisent. Exigez dès maintenant un <b>onduleur hybride ou la compatibilité batterie AC, par écrit au devis</b> : c’est LE point qui rendra l’ajout facile et bon marché plus tard.</li>'
-    + '<li><b>Aides en jeu (2026)</b> : la prime à l’autoconsommation est SUPPRIMÉE depuis l’arrêté S21 du 1er juin 2026 (sauf demandes de raccordement déposées avant le 5 juin 2026). Reste : le rachat du surplus par EDF OA (≈ 1 c€/kWh (confirmé EDF, déc. 2026), contrat 20 ans) et la TVA : 10 % si ≤ 3 kWc (logement > 2 ans), et 5,5 % possible jusqu’à 9 kWc SI l’installation inclut un système de pilotage intelligent (EMS). Un devis ≤ 3 kWc en TVA 20 % doit être corrigé.</li>'
+    + '<li><b>Aides en jeu (2026)</b> : la prime à l’autoconsommation est SUPPRIMÉE depuis l’arrêté S21 du 1er juin 2026 (sauf demandes de raccordement déposées avant le 5 juin 2026). Reste : le rachat du surplus par EDF OA (≈ 1,1 c€/kWh (confirmé EDF + Hello Watt, déc. 2026), indexé 2 %/an sur 20 ans, contrat 20 ans) et la TVA : 10 % si ≤ 3 kWc (logement > 2 ans), et 5,5 % possible jusqu’à 9 kWc SI l’installation inclut un système de pilotage intelligent (EMS). Un devis ≤ 3 kWc en TVA 20 % doit être corrigé.</li>'
     + '</ul></div>';
 }
 
@@ -744,7 +744,7 @@ function renderBatterie(){
 function renderParametres(){
   const p = state.params, w = p.poids;
   return '<div class="card"><h2>⚙️ Hypothèses de calcul</h2>'
-    + '<p class="sub">Ajustez selon votre région (productivité) et les tarifs en vigueur. La prime à l’autoconsommation est supprimée depuis juin 2026 (champ conservé à 0 par défaut, utile seulement pour les dossiers déposés avant le 5 juin 2026). Le tarif de rachat du surplus (≈ 1 c€/kWh (confirmé EDF, déc. 2026), révisé chaque trimestre, garanti 20 ans) est à vérifier sur le site EDF OA.</p>'
+    + '<p class="sub">Ajustez selon votre région (productivité) et les tarifs en vigueur. La prime à l’autoconsommation est supprimée depuis juin 2026 (champ conservé à 0 par défaut, utile seulement pour les dossiers déposés avant le 5 juin 2026). Le tarif de rachat du surplus (tarif unifié 1,1 c€/kWh pour ≤ 100 kWc (confirmé EDF + Hello Watt, déc. 2026), indexé 2 %/an sur 20 ans (max 1,6 c€/kWh en fin de contrat), garanti 20 ans) est à vérifier sur le site EDF OA.</p>'
     + '<div class="grid">'
     + fieldHtml("param", "productivite", "Productivité (kWh/kWc/an)", "number", null, p.productivite)
     + fieldHtml("param", "prixElec", "Prix électricité (€/kWh TTC)", "number", null, p.prixElec)
